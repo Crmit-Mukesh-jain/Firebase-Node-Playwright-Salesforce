@@ -1,0 +1,26 @@
+{
+  "name": "intergrationwithexceldata",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "cross-env": "^7.0.3",
+    "exceljs": "^4.4.0"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.54.1",
+    "axios": "^1.10.0",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "luxon": "^3.7.1",
+    "xlsx": "^0.18.5"
+  }
+}
